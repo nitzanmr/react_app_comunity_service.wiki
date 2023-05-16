@@ -5,7 +5,7 @@
   * [UML Chart](https://github.com/nitzanmr/react_app_comunity_service/blob/main/UML%20FOR%20L%20Oro%20Nelech.pdf)
   * [DB Tables Plan](https://github.com/nitzanmr/react_app_comunity_service/blob/main/database_architecto.pdf)
   * [APP Design](https://app.uizard.io/p/be144ca1)
-  > Use Case Templates
-    * [Send Messege](https://github.com/nitzanmr/react_app_comunity_service/wiki/Send-messege-Template)
-    * [Show Activities](https://github.com/nitzanmr/react_app_comunity_service/wiki/Show-Activities)
-    * [Volunter Signup](https://github.com/nitzanmr/react_app_comunity_service/wiki/Volunteers-Sign-Up)
+  * Use Case Templates
+    > [Send Messege](https://github.com/nitzanmr/react_app_comunity_service/wiki/Send-messege-Template)
+    > [Show Activities](https://github.com/nitzanmr/react_app_comunity_service/wiki/Show-Activities)
+    > [Volunter Signup](https://github.com/nitzanmr/react_app_comunity_service/wiki/Volunteers-Sign-Up)
