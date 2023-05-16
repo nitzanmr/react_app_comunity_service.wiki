@@ -1,1 +1,4 @@
-Sidebar
+* home
+* Team page
+* ReadMe
+* Planing
