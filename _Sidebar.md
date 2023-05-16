@@ -7,5 +7,5 @@
   * [APP Design](https://app.uizard.io/p/be144ca1)
   * Use Case Templates
     > [Send Messege](https://github.com/nitzanmr/react_app_comunity_service/wiki/Send-messege-Template)<br>
-    > [Show Activities](https://github.com/nitzanmr/react_app_comunity_service/wiki/Show-Activities)
+    > [Show Activities](https://github.com/nitzanmr/react_app_comunity_service/wiki/Show-Activities)<br>
     > [Volunter Signup](https://github.com/nitzanmr/react_app_comunity_service/wiki/Volunteers-Sign-Up)
