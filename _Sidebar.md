@@ -2,6 +2,6 @@
 * [Team Page](https://github.com/nitzanmr/react_app_comunity_service/wiki/Team-page)
 * [ReadMe](https://github.com/nitzanmr/react_app_comunity_service/wiki/ReadMe)
 * Planing
-  * UML Chart
-  * DB Tables plan
-  * 
+  * [UML Chart](https://github.com/nitzanmr/react_app_comunity_service/blob/main/UML%20FOR%20L%20Oro%20Nelech.pdf)
+  * [DB Tables Plan](https://github.com/nitzanmr/react_app_comunity_service/blob/main/database_architecto.pdf)
+  * [APP Design](https://app.uizard.io/p/be144ca1)
