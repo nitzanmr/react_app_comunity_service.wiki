@@ -1,1 +1,0 @@
-[[UML](UML FOR L Oro Nelech.pdf)]]
